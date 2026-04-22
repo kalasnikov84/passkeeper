@@ -1,0 +1,12 @@
+Metadata-Version: 2.4
+Name: passkeeper
+Version: 1.0.0
+Summary: Secure password manager with CLI and AES-GCM encryption
+Author: PassKeeper
+Requires-Python: >=3.8
+Requires-Dist: cryptography>=41.0.0
+Requires-Dist: click>=8.1.0
+Dynamic: author
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary

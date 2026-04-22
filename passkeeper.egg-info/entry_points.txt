@@ -1,0 +1,2 @@
+[console_scripts]
+passkeeper = passkeeper.cli:cli
