@@ -457,7 +457,7 @@ def info():
 ║    passkeeper gen         - Generate password                ║
 ║    passkeeper rm         - Remove vault                     ║
 ║                                                              ║
-║  For help: https://github.com/kalasnikovweb/passkeeper       ║
+║  For help: https://github.com/kalasnikov84/passkeeper       ║
 ║  Telegram: @kalasnikov_web9                                ║
 ╚══════════════════════════════════════════════════════════════╝
 """)
